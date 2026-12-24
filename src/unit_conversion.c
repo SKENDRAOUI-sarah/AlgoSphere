@@ -17,6 +17,19 @@ static double lengthFactor(int unit)
         return NAN;
     }
 }
+static double volumeFactor(int unit)
+{
+    switch (unit)
+    {
+    case 1:
+        return 1.0; // l
+    case 2:
+        return 0.001; // ml
+    default:
+        return NAN;
+    }
+}
+
 double convertLength(double value, int from, int to)
 {
     double m;
@@ -24,3 +37,12 @@ double convertLength(double value, int from, int to)
     value = m / lengthFactor(to);
     return value;
 }
+
+double convertVolume(double value, int from, int to)
+{
+    double l;
+    l = volumeFactor(from) * value;
+    value = l / volumeFactor(to);
+    return value;
+}
+ 

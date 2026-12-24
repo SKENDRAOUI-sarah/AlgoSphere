@@ -9,5 +9,12 @@
   return: the converted value, or NAN if a unit code is invalid
  */
 double convertLength(double value, int from, int to);
-
+/*
+  Converts a Volume from one unit to another.
+  value : the Volume to convert
+  from  : source unit (1=l, 2=ml)
+  to    : target unit (same codes)
+  return: the converted value, or NAN if a unit code is invalid
+ */
+double convertVolume(double value, int from, int to);
 #endif
