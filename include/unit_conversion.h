@@ -27,4 +27,12 @@ double convertVolume(double value, int from, int to);
  */
 double convertWeight(double value, int from, int to);
  
+/*
+  Converts a Temp from one unit to another.
+  value : the Temp to convert
+  from  : source unit (1=Celsius, 2=Fahrenheit)
+  to    : target unit (same codes)
+  return: the converted value, or NAN if a unit code is invalid
+ */
+double convertTemp(double value, int from, int to);
 #endif

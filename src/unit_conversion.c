@@ -66,3 +66,21 @@ double convertWeight(double value, int from, int to)
     value = g / weightFactor(to);
     return value;
 }
+
+double convertTemp(double value, int from, int to)
+{
+    if( (from== 1 && to== 1) || (from==2 && to== 2))
+    {
+        return value; 
+    }
+    if( from== 1 && to== 2 )
+    { 
+     return value*9.0/5.0 + 32;
+    } 
+    if(from==2 && to==1)
+    {
+     return (value-32)*5.0/9.0;
+    }
+     return NAN;
+    
+ }
