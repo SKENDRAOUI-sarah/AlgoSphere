@@ -29,7 +29,20 @@ static double volumeFactor(int unit)
         return NAN;
     }
 }
-
+static double weightFactor(int unit)
+{
+    switch (unit)
+    {
+    case 1:
+        return 1000.0; // kg
+    case 2:
+        return 1.0; // g
+    case 3:
+        return 0.001; // mg
+    default:
+        return NAN;
+    }
+}
 double convertLength(double value, int from, int to)
 {
     double m;
@@ -46,3 +59,10 @@ double convertVolume(double value, int from, int to)
     return value;
 }
  
+double convertWeight(double value, int from, int to)
+{
+    double g;
+    g = weightFactor(from) * value;
+    value = g / weightFactor(to);
+    return value;
+}
