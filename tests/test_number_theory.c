@@ -14,4 +14,11 @@ int main(void)
     printf("Single element lcm: expected 15, actual %d\n",lcmArray(single, 1));
     printf("With zero lcm: expected 0, actual %d\n",lcmArray(withZero, 3));  
 
+    printf("is 12 Abundant? %d\n",isAbundant(12));
+    printf("is 8 Deficient? %d\n",isDeficient(8));
+    
+    printf("are 220 and 284 Amicable? %d\n",isAmicable(220, 284));
+    printf("are 6 and 6 Amicable? %d\n",isAmicable(6, 6));
+
 }
+return0; 

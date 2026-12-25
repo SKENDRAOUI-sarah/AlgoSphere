@@ -20,6 +20,24 @@ static int lcm(int a, int b)
     return a*b/gcd( a,  b);
 }
 
+static int sumDivisors(int n)
+{
+  int sum;
+  sum=0;
+  int i;
+  for ( i = 1; i < n; i++)
+  {
+    if(n % i== 0 ) 
+    {  
+       sum=sum+i;
+    }
+    
+  }
+  return sum;
+}
+
+
+
 int gcdArray(int numbers[], int n)
 {
    int result;
@@ -52,4 +70,35 @@ int lcmArray(int numbers[], int n)
     result=lcm(result, numbers[i] );
    }
    return result;
+}
+
+int isAbundant(int n)
+{
+    if (sumDivisors(n)>n)
+    {
+     return 1;
+    }
+    else
+    return 0;
+}
+
+int isDeficient(int n)
+{
+    if (sumDivisors(n)<n)
+    {
+     return 1;
+    }
+    else
+    return 0;
+}
+
+int isAmicable(int a, int b)
+{
+ if((a!=b) && (a==sumDivisors(b)) && (b==sumDivisors(a)))
+ {
+    return 1;
+ }
+ else
+    return 0;
+ 
 }
