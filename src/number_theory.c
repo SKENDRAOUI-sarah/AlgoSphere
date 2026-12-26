@@ -1,3 +1,4 @@
+#include <stdio.h>
 #include "number_theory.h"
 static int gcd(int a, int b)
 {
@@ -36,7 +37,24 @@ static int sumDivisors(int n)
   return sum;
 }
 
+static int isPrime(int n)
+{
+int i;
+if (n<2)
+{
+return 0;
+}
 
+for ( i = 2; i < n; i++)
+{
+    if (n%i==0)
+    {
+      return 0;
+    }
+    
+}
+ return 1;
+}
 
 int gcdArray(int numbers[], int n)
 {
@@ -101,4 +119,18 @@ int isAmicable(int a, int b)
  else
     return 0;
  
+}
+
+void generatePrimes(int start, int end)
+{
+    int i;
+    for ( i = start; i <= end; i++)
+    {
+       if (isPrime(i)==1)
+       {
+        printf("%d ", i);
+       }
+       
+    }
+    
 }

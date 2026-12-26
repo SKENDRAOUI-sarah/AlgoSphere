@@ -20,5 +20,8 @@ int main(void)
     printf("are 220 and 284 Amicable? %d\n",isAmicable(220, 284));
     printf("are 6 and 6 Amicable? %d\n",isAmicable(6, 6));
 
+    printf("primes from 1 to 30:\n");
+     generatePrimes(1 ,30 );
+
+  return 0;    
 }
-return0; 

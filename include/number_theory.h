@@ -38,6 +38,14 @@ int isDeficient(int n);
  * return  : 1 if a and b are amicable and 0 if not
  */
 int isAmicable(int a, int b);
+
+/*
+ * Displays all prime numbers in a given interval
+ *  start  : the number which the interval starts with 
+ *  end : the number which the interval ends with
+ */
+void generatePrimes(int start, int end);
+
 #endif
 
 
